@@ -1,0 +1,511 @@
+[
+  {
+    "slug": "emerald-viridian",
+    "name": "Emerald Viridian",
+    "family": "Botanical Greens",
+    "difficulty": "Beginner",
+    "counts": {
+      "Y": 2,
+      "B": 2
+    },
+    "recipe": "2Y · 2B",
+    "recipeLong": "2 Yellow · 2 Blue",
+    "drops": 4,
+    "rgb": {
+      "r": 0,
+      "g": 125,
+      "b": 75
+    },
+    "hex": "#007D4B",
+    "tip": "Equal Hansa Yellow and Ultramarine Blue yield vivid subtractive green — never muddy gray."
+  },
+  {
+    "slug": "vermilion-stamp",
+    "name": "Vermilion Stamp",
+    "family": "Reds & Corals",
+    "difficulty": "Beginner",
+    "counts": {
+      "R": 3,
+      "Y": 1
+    },
+    "recipe": "3R · 1Y",
+    "recipeLong": "3 Red · 1 Yellow",
+    "drops": 4,
+    "rgb": {
+      "r": 243,
+      "g": 75,
+      "b": 38
+    },
+    "hex": "#F34B26",
+    "tip": "Warm Cadmium Red with one drop of Hansa Yellow for classic studio seal vibrancy."
+  },
+  {
+    "slug": "chartreuse-leaf",
+    "name": "Chartreuse Leaf",
+    "family": "Botanical Greens",
+    "difficulty": "Beginner",
+    "counts": {
+      "Y": 4,
+      "B": 1
+    },
+    "recipe": "4Y · 1B",
+    "recipeLong": "4 Yellow · 1 Blue",
+    "drops": 5,
+    "rgb": {
+      "r": 64,
+      "g": 157,
+      "b": 59
+    },
+    "hex": "#409D3B",
+    "tip": "Let Hansa Yellow dominate 4:1 over Ultramarine Blue for sunlit spring foliage."
+  },
+  {
+    "slug": "burnt-sienna",
+    "name": "Burnt Sienna",
+    "family": "Warm Earths",
+    "difficulty": "Beginner",
+    "counts": {
+      "R": 2,
+      "Y": 1,
+      "K": 1
+    },
+    "recipe": "2R · 1Y · 1K",
+    "recipeLong": "2 Red · 1 Yellow · 1 Black",
+    "drops": 4,
+    "rgb": {
+      "r": 107,
+      "g": 65,
+      "b": 46
+    },
+    "hex": "#6B412E",
+    "tip": "Deepen warm orange-red with 1 drop Mars Black to pull it into roasted clay territory."
+  },
+  {
+    "slug": "cypress-pine",
+    "name": "Cypress Pine",
+    "family": "Botanical Greens",
+    "difficulty": "Beginner",
+    "counts": {
+      "Y": 1,
+      "B": 2,
+      "K": 1
+    },
+    "recipe": "1Y · 2B · 1K",
+    "recipeLong": "1 Yellow · 2 Blue · 1 Black",
+    "drops": 4,
+    "rgb": {
+      "r": 41,
+      "g": 73,
+      "b": 63
+    },
+    "hex": "#29493F",
+    "tip": "Blue-leaning green deepened with Mars Black for evergreen shadow richness."
+  },
+  {
+    "slug": "sicilian-apricot",
+    "name": "Sicilian Apricot",
+    "family": "Reds & Corals",
+    "difficulty": "Beginner",
+    "counts": {
+      "R": 1,
+      "Y": 2,
+      "W": 2
+    },
+    "recipe": "1R · 2Y · 2W",
+    "recipeLong": "1 Red · 2 Yellow · 2 White",
+    "drops": 5,
+    "rgb": {
+      "r": 255,
+      "g": 146,
+      "b": 66
+    },
+    "hex": "#FF9242",
+    "tip": "Start with a 1:2 red-yellow orange base, then lift softly with Titanium White."
+  },
+  {
+    "slug": "coral-blush",
+    "name": "Coral Blush",
+    "family": "Reds & Corals",
+    "difficulty": "Studio",
+    "counts": {
+      "R": 2,
+      "Y": 1,
+      "W": 2
+    },
+    "recipe": "2R · 1Y · 2W",
+    "recipeLong": "2 Red · 1 Yellow · 2 White",
+    "drops": 5,
+    "rgb": {
+      "r": 255,
+      "g": 118,
+      "b": 74
+    },
+    "hex": "#FF764A",
+    "tip": "Equal tinting of warm coral-red creates a luminous daylight blush."
+  },
+  {
+    "slug": "celadon-glaze",
+    "name": "Celadon Glaze",
+    "family": "Botanical Greens",
+    "difficulty": "Studio",
+    "counts": {
+      "Y": 1,
+      "B": 1,
+      "W": 4
+    },
+    "recipe": "1Y · 1B · 4W",
+    "recipeLong": "1 Yellow · 1 Blue · 4 White",
+    "drops": 6,
+    "rgb": {
+      "r": 102,
+      "g": 186,
+      "b": 139
+    },
+    "hex": "#66BA8B",
+    "tip": "A delicate 1:1 green wash suspended in four parts Titanium White."
+  },
+  {
+    "slug": "aegean-teal",
+    "name": "Aegean Teal",
+    "family": "Coastal Blues",
+    "difficulty": "Studio",
+    "counts": {
+      "B": 3,
+      "Y": 2,
+      "W": 1
+    },
+    "recipe": "2Y · 3B · 1W",
+    "recipeLong": "2 Yellow · 3 Blue · 1 White",
+    "drops": 6,
+    "rgb": {
+      "r": 0,
+      "g": 134,
+      "b": 96
+    },
+    "hex": "#008660",
+    "tip": "Slightly more Blue than Yellow, opened up with 1 drop White for Mediterranean depth."
+  },
+  {
+    "slug": "cerulean-mist",
+    "name": "Cerulean Mist",
+    "family": "Coastal Blues",
+    "difficulty": "Studio",
+    "counts": {
+      "B": 2,
+      "W": 3,
+      "Y": 1
+    },
+    "recipe": "1Y · 2B · 3W",
+    "recipeLong": "1 Yellow · 2 Blue · 3 White",
+    "drops": 6,
+    "rgb": {
+      "r": 47,
+      "g": 161,
+      "b": 134
+    },
+    "hex": "#2FA186",
+    "tip": "Add just 1 drop Yellow to tinted Ultramarine Blue to warm it toward atmospheric sky."
+  },
+  {
+    "slug": "prussian-dusk",
+    "name": "Prussian Dusk",
+    "family": "Coastal Blues",
+    "difficulty": "Studio",
+    "counts": {
+      "B": 3,
+      "K": 1,
+      "Y": 1
+    },
+    "recipe": "1Y · 3B · 1K",
+    "recipeLong": "1 Yellow · 3 Blue · 1 Black",
+    "drops": 5,
+    "rgb": {
+      "r": 34,
+      "g": 76,
+      "b": 70
+    },
+    "hex": "#224C46",
+    "tip": "Deep coastal blue anchored by Mars Black and a subtle green undertone."
+  },
+  {
+    "slug": "imperial-plum",
+    "name": "Imperial Plum",
+    "family": "Studio Violets",
+    "difficulty": "Studio",
+    "counts": {
+      "R": 2,
+      "B": 2,
+      "K": 1
+    },
+    "recipe": "2R · 2B · 1K",
+    "recipeLong": "2 Red · 2 Blue · 1 Black",
+    "drops": 5,
+    "rgb": {
+      "r": 65,
+      "g": 55,
+      "b": 65
+    },
+    "hex": "#413741",
+    "tip": "Equal Red and Blue form authentic painter violet; Mars Black adds velvet depth."
+  },
+  {
+    "slug": "burgundy-mulberry",
+    "name": "Burgundy Mulberry",
+    "family": "Studio Violets",
+    "difficulty": "Studio",
+    "counts": {
+      "R": 3,
+      "B": 1,
+      "K": 1
+    },
+    "recipe": "3R · 1B · 1K",
+    "recipeLong": "3 Red · 1 Blue · 1 Black",
+    "drops": 5,
+    "rgb": {
+      "r": 83,
+      "g": 54,
+      "b": 58
+    },
+    "hex": "#53363A",
+    "tip": "Red-dominant wine shade grounded with Ultramarine and Mars Black."
+  },
+  {
+    "slug": "venetian-rose",
+    "name": "Venetian Rose",
+    "family": "Reds & Corals",
+    "difficulty": "Studio",
+    "counts": {
+      "R": 2,
+      "W": 3,
+      "B": 1
+    },
+    "recipe": "2R · 1B · 3W",
+    "recipeLong": "2 Red · 1 Blue · 3 White",
+    "drops": 6,
+    "rgb": {
+      "r": 148,
+      "g": 105,
+      "b": 124
+    },
+    "hex": "#94697C",
+    "tip": "A single drop of Ultramarine Blue cools Titanium White and Red into muted gallery rose."
+  },
+  {
+    "slug": "periwinkle-wash",
+    "name": "Periwinkle Wash",
+    "family": "Studio Violets",
+    "difficulty": "Studio",
+    "counts": {
+      "B": 3,
+      "R": 1,
+      "W": 3
+    },
+    "recipe": "1R · 3B · 3W",
+    "recipeLong": "1 Red · 3 Blue · 3 White",
+    "drops": 7,
+    "rgb": {
+      "r": 94,
+      "g": 108,
+      "b": 152
+    },
+    "hex": "#5E6C98",
+    "tip": "Cool blue-violet lifted halfway with Titanium White."
+  },
+  {
+    "slug": "dusty-lavender",
+    "name": "Dusty Lavender",
+    "family": "Studio Violets",
+    "difficulty": "Studio",
+    "counts": {
+      "R": 1,
+      "B": 2,
+      "W": 4
+    },
+    "recipe": "1R · 2B · 4W",
+    "recipeLong": "1 Red · 2 Blue · 4 White",
+    "drops": 7,
+    "rgb": {
+      "r": 118,
+      "g": 122,
+      "b": 158
+    },
+    "hex": "#767A9E",
+    "tip": "Heavy Titanium White over a cool 1:2 red-blue violet gives chalky floral lilac."
+  },
+  {
+    "slug": "terracotta-clay",
+    "name": "Terracotta Clay",
+    "family": "Warm Earths",
+    "difficulty": "Master",
+    "counts": {
+      "R": 2,
+      "Y": 2,
+      "W": 1,
+      "K": 1
+    },
+    "recipe": "2R · 2Y · 1W · 1K",
+    "recipeLong": "2 Red · 2 Yellow · 1 White · 1 Black",
+    "drops": 6,
+    "rgb": {
+      "r": 138,
+      "g": 91,
+      "b": 57
+    },
+    "hex": "#8A5B39",
+    "tip": "Balance Cadmium Red and Hansa Yellow evenly, then ground with 1 drop Mars Black and White."
+  },
+  {
+    "slug": "raw-ochre",
+    "name": "Raw Ochre",
+    "family": "Warm Earths",
+    "difficulty": "Master",
+    "counts": {
+      "Y": 4,
+      "R": 1,
+      "K": 1,
+      "W": 1
+    },
+    "recipe": "1R · 4Y · 1W · 1K",
+    "recipeLong": "1 Red · 4 Yellow · 1 White · 1 Black",
+    "drops": 7,
+    "rgb": {
+      "r": 143,
+      "g": 110,
+      "b": 53
+    },
+    "hex": "#8F6E35",
+    "tip": "Yellow-dominant earth tone: keep Red and Black restrained so the ochre stays golden."
+  },
+  {
+    "slug": "botanical-sage",
+    "name": "Botanical Sage",
+    "family": "Botanical Greens",
+    "difficulty": "Master",
+    "counts": {
+      "Y": 2,
+      "B": 2,
+      "W": 3,
+      "K": 1
+    },
+    "recipe": "2Y · 2B · 3W · 1K",
+    "recipeLong": "2 Yellow · 2 Blue · 3 White · 1 Black",
+    "drops": 8,
+    "rgb": {
+      "r": 83,
+      "g": 124,
+      "b": 95
+    },
+    "hex": "#537C5F",
+    "tip": "Soften a balanced green with Titanium White and a touch of Mars Black for dry herbarium sage."
+  },
+  {
+    "slug": "moss-olive",
+    "name": "Moss Olive",
+    "family": "Botanical Greens",
+    "difficulty": "Master",
+    "counts": {
+      "Y": 3,
+      "B": 1,
+      "R": 1,
+      "K": 1
+    },
+    "recipe": "1R · 3Y · 1B · 1K",
+    "recipeLong": "1 Red · 3 Yellow · 1 Blue · 1 Black",
+    "drops": 6,
+    "rgb": {
+      "r": 88,
+      "g": 83,
+      "b": 51
+    },
+    "hex": "#585333",
+    "tip": "Warm yellow-green neutralized slightly toward earth with a drop of its red complement and black."
+  },
+  {
+    "slug": "slate-harbor",
+    "name": "Slate Harbor",
+    "family": "Coastal Blues",
+    "difficulty": "Master",
+    "counts": {
+      "B": 2,
+      "W": 2,
+      "K": 1,
+      "R": 1
+    },
+    "recipe": "1R · 2B · 2W · 1K",
+    "recipeLong": "1 Red · 2 Blue · 2 White · 1 Black",
+    "drops": 6,
+    "rgb": {
+      "r": 86,
+      "g": 89,
+      "b": 103
+    },
+    "hex": "#565967",
+    "tip": "Neutralize blue with its warm complement and white for stormy stone-slate."
+  },
+  {
+    "slug": "warm-taupe",
+    "name": "Warm Taupe",
+    "family": "Archival Neutrals",
+    "difficulty": "Master",
+    "counts": {
+      "W": 3,
+      "K": 1,
+      "R": 1,
+      "Y": 1
+    },
+    "recipe": "1R · 1Y · 3W · 1K",
+    "recipeLong": "1 Red · 1 Yellow · 3 White · 1 Black",
+    "drops": 6,
+    "rgb": {
+      "r": 151,
+      "g": 117,
+      "b": 88
+    },
+    "hex": "#977558",
+    "tip": "Classic neutral triad warmed subtly away from cool graphite gray."
+  },
+  {
+    "slug": "warm-sand",
+    "name": "Warm Sand",
+    "family": "Archival Neutrals",
+    "difficulty": "Master",
+    "counts": {
+      "W": 5,
+      "Y": 2,
+      "R": 1,
+      "K": 1
+    },
+    "recipe": "1R · 2Y · 5W · 1K",
+    "recipeLong": "1 Red · 2 Yellow · 5 White · 1 Black",
+    "drops": 9,
+    "rgb": {
+      "r": 168,
+      "g": 136,
+      "b": 92
+    },
+    "hex": "#A8885C",
+    "tip": "Build a generous Titanium White base before adding tiny ochre warmth drops."
+  },
+  {
+    "slug": "parchment-ivory",
+    "name": "Parchment Ivory",
+    "family": "Archival Neutrals",
+    "difficulty": "Master",
+    "counts": {
+      "W": 8,
+      "Y": 2,
+      "R": 1,
+      "K": 1
+    },
+    "recipe": "1R · 2Y · 8W · 1K",
+    "recipeLong": "1 Red · 2 Yellow · 8 White · 1 Black",
+    "drops": 12,
+    "rgb": {
+      "r": 181,
+      "g": 150,
+      "b": 107
+    },
+    "hex": "#B5966B",
+    "tip": "Eight parts Titanium White tinted with subtle warm earth for archival cotton paper."
+  }
+]
