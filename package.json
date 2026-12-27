@@ -1,0 +1,37 @@
+{
+  "name": "kubelka-munk-paint-mixer",
+  "version": "1.0.0",
+  "description": "36-band two-constant Kubelka-Munk subtractive paint mixing engine, CIEDE2000 (ΔE00) scorer, and 24 verified artist paint recipes (zero-dependency ESM).",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./kubelka-munk": "./src/kubelka-munk.js",
+    "./ciede2000": "./src/ciede2000.js",
+    "./shades": "./data/artist-shades-24.json"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/mix-demo.mjs"
+  },
+  "keywords": [
+    "kubelka-munk",
+    "color-science",
+    "ciede2000",
+    "paint-mixing",
+    "subtractive-color",
+    "color-matching",
+    "spectral-color",
+    "color-theory"
+  ],
+  "author": "lmpquan",
+  "license": "MIT",
+  "homepage": "https://colormatching.me",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lmpquan/kubelka-munk-paint-mixer.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
