@@ -1,0 +1,25 @@
+slug,name,family,difficulty,recipe,drops,R,Y,B,W,K,hex,r,g,b,tip
+emerald-viridian,Emerald Viridian,Botanical Greens,Beginner,2Y · 2B,4,0,2,2,0,0,#007D4B,0,125,75,Equal Hansa Yellow and Ultramarine Blue yield vivid subtractive green — never muddy gray.
+vermilion-stamp,Vermilion Stamp,Reds & Corals,Beginner,3R · 1Y,4,3,1,0,0,0,#F34B26,243,75,38,Warm Cadmium Red with one drop of Hansa Yellow for classic studio seal vibrancy.
+chartreuse-leaf,Chartreuse Leaf,Botanical Greens,Beginner,4Y · 1B,5,0,4,1,0,0,#409D3B,64,157,59,Let Hansa Yellow dominate 4:1 over Ultramarine Blue for sunlit spring foliage.
+burnt-sienna,Burnt Sienna,Warm Earths,Beginner,2R · 1Y · 1K,4,2,1,0,0,1,#6B412E,107,65,46,Deepen warm orange-red with 1 drop Mars Black to pull it into roasted clay territory.
+cypress-pine,Cypress Pine,Botanical Greens,Beginner,1Y · 2B · 1K,4,0,1,2,0,1,#29493F,41,73,63,Blue-leaning green deepened with Mars Black for evergreen shadow richness.
+sicilian-apricot,Sicilian Apricot,Reds & Corals,Beginner,1R · 2Y · 2W,5,1,2,0,2,0,#FF9242,255,146,66,"Start with a 1:2 red-yellow orange base, then lift softly with Titanium White."
+coral-blush,Coral Blush,Reds & Corals,Studio,2R · 1Y · 2W,5,2,1,0,2,0,#FF764A,255,118,74,Equal tinting of warm coral-red creates a luminous daylight blush.
+celadon-glaze,Celadon Glaze,Botanical Greens,Studio,1Y · 1B · 4W,6,0,1,1,4,0,#66BA8B,102,186,139,A delicate 1:1 green wash suspended in four parts Titanium White.
+aegean-teal,Aegean Teal,Coastal Blues,Studio,2Y · 3B · 1W,6,0,2,3,1,0,#008660,0,134,96,"Slightly more Blue than Yellow, opened up with 1 drop White for Mediterranean depth."
+cerulean-mist,Cerulean Mist,Coastal Blues,Studio,1Y · 2B · 3W,6,0,1,2,3,0,#2FA186,47,161,134,Add just 1 drop Yellow to tinted Ultramarine Blue to warm it toward atmospheric sky.
+prussian-dusk,Prussian Dusk,Coastal Blues,Studio,1Y · 3B · 1K,5,0,1,3,0,1,#224C46,34,76,70,Deep coastal blue anchored by Mars Black and a subtle green undertone.
+imperial-plum,Imperial Plum,Studio Violets,Studio,2R · 2B · 1K,5,2,0,2,0,1,#413741,65,55,65,Equal Red and Blue form authentic painter violet; Mars Black adds velvet depth.
+burgundy-mulberry,Burgundy Mulberry,Studio Violets,Studio,3R · 1B · 1K,5,3,0,1,0,1,#53363A,83,54,58,Red-dominant wine shade grounded with Ultramarine and Mars Black.
+venetian-rose,Venetian Rose,Reds & Corals,Studio,2R · 1B · 3W,6,2,0,1,3,0,#94697C,148,105,124,A single drop of Ultramarine Blue cools Titanium White and Red into muted gallery rose.
+periwinkle-wash,Periwinkle Wash,Studio Violets,Studio,1R · 3B · 3W,7,1,0,3,3,0,#5E6C98,94,108,152,Cool blue-violet lifted halfway with Titanium White.
+dusty-lavender,Dusty Lavender,Studio Violets,Studio,1R · 2B · 4W,7,1,0,2,4,0,#767A9E,118,122,158,Heavy Titanium White over a cool 1:2 red-blue violet gives chalky floral lilac.
+terracotta-clay,Terracotta Clay,Warm Earths,Master,2R · 2Y · 1W · 1K,6,2,2,0,1,1,#8A5B39,138,91,57,"Balance Cadmium Red and Hansa Yellow evenly, then ground with 1 drop Mars Black and White."
+raw-ochre,Raw Ochre,Warm Earths,Master,1R · 4Y · 1W · 1K,7,1,4,0,1,1,#8F6E35,143,110,53,Yellow-dominant earth tone: keep Red and Black restrained so the ochre stays golden.
+botanical-sage,Botanical Sage,Botanical Greens,Master,2Y · 2B · 3W · 1K,8,0,2,2,3,1,#537C5F,83,124,95,Soften a balanced green with Titanium White and a touch of Mars Black for dry herbarium sage.
+moss-olive,Moss Olive,Botanical Greens,Master,1R · 3Y · 1B · 1K,6,1,3,1,0,1,#585333,88,83,51,Warm yellow-green neutralized slightly toward earth with a drop of its red complement and black.
+slate-harbor,Slate Harbor,Coastal Blues,Master,1R · 2B · 2W · 1K,6,1,0,2,2,1,#565967,86,89,103,Neutralize blue with its warm complement and white for stormy stone-slate.
+warm-taupe,Warm Taupe,Archival Neutrals,Master,1R · 1Y · 3W · 1K,6,1,1,0,3,1,#977558,151,117,88,Classic neutral triad warmed subtly away from cool graphite gray.
+warm-sand,Warm Sand,Archival Neutrals,Master,1R · 2Y · 5W · 1K,9,1,2,0,5,1,#A8885C,168,136,92,Build a generous Titanium White base before adding tiny ochre warmth drops.
+parchment-ivory,Parchment Ivory,Archival Neutrals,Master,1R · 2Y · 8W · 1K,12,1,2,0,8,1,#B5966B,181,150,107,Eight parts Titanium White tinted with subtle warm earth for archival cotton paper.
